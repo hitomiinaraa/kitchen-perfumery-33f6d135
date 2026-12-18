@@ -6,6 +6,7 @@
 // turning sharp, while patchouli and cedarwood anchor the drydown.
 // Every amount lands on a tenth of a gram, the finest step most
 // kitchen scales show, so a beginner can weigh it as written.
+// Let a finished blend rest a while before deciding whether it is done.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = `Kitchen Black Opium-inspired perfume, 20 g batch (about 24 ml)
